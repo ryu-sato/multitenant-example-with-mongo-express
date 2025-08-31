@@ -20,7 +20,8 @@
 		}
 	},
 	"features": {
-		"ghcr.io/devcontainers/features/git:1": {}
+		"ghcr.io/devcontainers/features/git:1": {},
+		"ghcr.io/jsburckhardt/devcontainer-features/uv:1": {}
 	}
 
 	// Use 'forwardPorts' to make a list of ports inside the container available locally.
